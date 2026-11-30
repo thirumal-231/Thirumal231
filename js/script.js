@@ -10,7 +10,7 @@ const PROJECTS = [
     title: "Tru Kanban — realtime collaborative board",
     short: "Tru Kanban",
     dates: "Jan 2026 – Feb 2026",
-    media: yt("qEnW_jNVW-I"),
+    media: yt("ckxhCyL6JTw"),
     caption: [
       "Full-stack Kanban app with drag-and-drop boards and optimistic TanStack Query updates for a snappy UI.",
       "Socket.io lets you invite friends and collaborate on the same board in real time.",
@@ -18,7 +18,7 @@ const PROJECTS = [
     ],
     tags: ["Node.js", "Express", "PostgreSQL", "DrizzleORM", "Socket.io", "React", "TanStackQuery", "DnDKit", "GeminiAI", "TailwindCSS"],
     links: [
-      { label: "Watch demo", href: "https://youtu.be/qEnW_jNVW-I", primary: true },
+      { label: "Watch demo", href: "https://youtu.be/ckxhCyL6JTw", primary: true },
       { label: "Source", href: "https://github.com/thirumal-231/collaborative-kanban-be" },
     ],
   },
