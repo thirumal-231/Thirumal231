@@ -1,47 +1,26 @@
-<div align="center">
-<img alt="Portfolio" src="https://github.com/dillionverma/portfolio/assets/16860528/57ffca81-3f0a-4425-b31d-094f61725455" width="90%">
-</div>
+# Thirumala Reddy — Portfolio
 
-# Portfolio [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fdillionverma%2Fportfolio)
+An Instagram-style developer portfolio built with plain HTML, CSS and JavaScript. No build step, no dependencies.
 
-Built with next.js, [shadcn/ui](https://ui.shadcn.com/), and [magic ui](https://magicui.design/), deployed on Vercel.
+## Structure
 
-# Features
+- `index.html` — page markup (profile header, highlights, tabs, modals)
+- `css/style.css` — styles, light/dark themes, responsive layout
+- `js/script.js` — content (projects, stories, certificates, socials) and interactions
+- `images/` — avatar, project GIFs and certificate logos
 
-- Setup only takes a few minutes by editing the [single config file](./src/data/resume.tsx)
-- Built using Next.js 14, React, Typescript, Shadcn/UI, TailwindCSS, Framer Motion, Magic UI
-- Includes a blog
-- Responsive for different devices
-- Optimized for Next.js and Vercel
+To change content, edit the data arrays at the top of `js/script.js`.
 
-# Getting Started Locally
+## Run locally
 
-1. Clone this repository to your local machine:
+Any static server works, for example:
 
-   ```bash
-   git clone https://github.com/dillionverma/portfolio
-   ```
+```bash
+python3 -m http.server 5173
+```
 
-2. Move to the cloned directory
+Then open http://localhost:5173.
 
-   ```bash
-   cd portfolio
-   ```
+## Deploy
 
-3. Install dependencies:
-
-   ```bash
-   pnpm install
-   ```
-
-4. Start the local Server:
-
-   ```bash
-   pnpm dev
-   ```
-
-5. Open the [Config file](./src/data/resume.tsx) and make changes
-
-# License
-
-Licensed under the [MIT license](https://github.com/dillionverma/portfolio/blob/main/LICENSE.md).
+Hosted on Vercel as a static site. `vercel.json` sets no framework and no build command, so Vercel serves the files as they are.
