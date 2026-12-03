@@ -27,7 +27,7 @@ const PROJECTS = [
     title: "Natours — tour booking platform",
     short: "Natours",
     dates: "Jun 2025 – Jul 2025",
-    media: yt("BT0mcVri1VU"),
+    media: yt("1rJR_dsgbL4"),
     caption: [
       "Full-stack tour booking platform built on Node.js & Express following MVC, with Stripe payments for online checkout.",
       "Responsive React front end: React Query for server state, Redux Toolkit for client state, React Router for navigation.",
