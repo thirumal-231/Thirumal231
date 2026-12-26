@@ -1,38 +1,38 @@
 # Thirumala Reddy — Portfolio
 
-A developer portfolio that looks like an operating system, built with plain HTML, CSS and JavaScript. No build step, no dependencies.
+A developer portfolio that looks like an operating system, built with React, Tailwind CSS, GSAP and Zustand (Vite for the build).
 
 It changes shape with the screen:
 
 | Screen | Look | How it works |
 | --- | --- | --- |
-| Laptop / desktop (≥1024px with a mouse) | macOS-style | Menu bar, desktop icons, dock, and windows you can drag, resize, minimize and zoom |
+| Laptop / desktop (≥1024px with a mouse) | macOS-style | Menu bar, project folders, a magnifying dock, and windows you can drag, resize, minimize and zoom |
 | Tablet (640–1023px, or any touch-only big screen) | iPadOS-style | Home screen with widgets and an app grid; apps open full screen |
 | Phone (<640px) | iOS-style | iPhone home screen; apps open full screen with a back button and home bar |
 
-Apps: About Me, Projects, Experience, Skills, Certificates, Messages (contact), Terminal (try `help`), Settings (light/dark/auto and wallpaper), plus Resume, GitHub and LinkedIn shortcuts.
+Apps: Projects (a Finder with a folder per project), About Me, Experience, Certificates, Resume, Messages (contact), Terminal (skills, plus commands: try `help`), Settings (light/dark/auto and wallpaper), and GitHub and LinkedIn shortcuts.
 
 Link straight to an app with a hash, e.g. `/#projects` or `/#messages`.
 
 ## Structure
 
-- `index.html` — the "OS" shell: menu bar, status bar, home screen, dock
-- `css/style.css` — every look. `<html data-device="mac|ipad|ios">` picks the layout; colours use `light-dark()` for light and dark themes
-- `js/script.js` — content (projects, experience, skills, certificates, socials) at the top, then the window manager and each app's render function
-- `images/` — avatar, project GIFs and certificate logos
-
-To change content, edit the DATA section at the top of `js/script.js`.
+- `src/data/content.js` — all the content: projects, experience, skills, certificates, links. **Edit this to update the site.**
+- `src/data/apps.js` — the list of apps, what sits in the dock, and the files in each project folder
+- `src/store.js` — Zustand stores: open windows, device, theme and wallpaper
+- `src/components/` — the "OS": window, menu bar, dock, desktop, home screen, icons, wallpaper
+- `src/apps/` — what's inside each window
+- `src/index.css` — colours (using `light-dark()`) and the `mac:` / `ipad:` / `ios:` / `touch:` Tailwind variants
+- `public/images/` — avatar, project GIFs and certificate logos
 
 ## Run locally
 
-Any static server works, for example:
-
 ```bash
-python3 -m http.server 5173
+npm install
+npm run dev
 ```
 
-Then open http://localhost:5173 and resize the browser window to see all three layouts.
+Resize the browser window to see all three layouts. `npm run build` writes the production site to `dist/`.
 
 ## Deploy
 
-Hosted on Vercel as a static site. `vercel.json` sets no framework and no build command, so Vercel serves the files as they are.
+Hosted on Vercel. `vercel.json` tells Vercel to run `npm run build` and serve `dist/`.
